@@ -1,0 +1,41 @@
+@font-face {
+    font-family: "natal";
+    src: url(../fonts/HelloChristmas-1Ge70.ttf) format(opentype) 
+    url(../fonts/HelloChristmas-nRjqV.otf) format(truetype);
+    font-weight: normal;
+    font-style: normal;
+
+}
+
+body {
+    background: #f3f3f3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.card {
+    background: white;
+    padding: 25px;
+    width: 350px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgb(0, 0, 0, 0.15);
+    text-align: center;
+}
+.card h1 {
+    font-family: 'natal' , sans-serif;
+    
+}
+.card p {
+    font-family:'natal', sans-serif;
+}
+button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    border: none;
+    background: #4c6ef5;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}

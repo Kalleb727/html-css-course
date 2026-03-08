@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Projeto Treino — Perfil & Portfólio</title>
+  <meta name="description" content="Projeto de treino em HTML e CSS: cartão de perfil, habilidades, galeria e formulário de contato." />
+  <!-- Estilos principais (tudo em um arquivo para treinar) -->
+</head>
+<body>
+  <!-- checkbox para alternar tema (dark/light) -->
+  <input type="checkbox" id="theme-toggle" />
+
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">KT</div>
+        <div>
+          <h1>Projeto Treino</h1>
+          <p>HTML & CSS — Pratique e personalize</p>
+        </div>
+      </div>
+
+      <div class="controls">
+        <label class="btn" for="theme-toggle">Trocar tema</label>
+        <button class="btn" onclick="alert('Dica: personalize imagens e cores!')">Dica</button>
+      </div>
+    </header>
+
+    <!-- SIDEBAR -- perfil e habilidades -->
+    <aside class="card">
+      <div class="avatar">
+        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=500&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="avatar">
+        <div>
+          <div class="name">Seu Nome</div>
+          <div class="role">Front‑end em treino</div>
+          <div class="bio">Curta descrição: gosto de criar interfaces limpas e testar novos efeitos com CSS.</div>
+        </div>
+      </div>
+
+      <div class="skills">
+        <div class="skill">
+          <strong>HTML</strong>
+          <div class="bar html"><i class="prog"></i></div>
+        </div>
+        <div class="skill">
+          <strong>CSS</strong>
+          <div class="bar css"><i class="prog"></i></div>
+        </div>
+        <div class="skill">
+          <strong>JavaScript (básico)</strong>
+          <div class="bar js"><i class="prog"></i></div>
+        </div>
+      </div>
+
+      <div style="margin-top:auto; display:flex; gap:8px; justify-content:space-between;">
+        <small class="muted">Foco: praticar layout e efeitos</small>
+        <small class="muted">Tempo: 30–60 min</small>
+      </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main>
+      <section class="intro">
+        <div>
+          <h2>Olá! Este é um projeto para treinar HTML e CSS</h2>
+          <p>Personalize o arquivo: troque cores, imagens, aumente barras de habilidade e experimente novos efeitos.</p>
+        </div>
+      </section>
+
+      <section>
+        <h3 style="margin:6px 0 8px 0">Portfólio</h3>
+        <div class="portfolio">
+          <article class="tile">
+            <img src="https://images.unsplash.com/photo-1503023345310-bd7c1de61c7d?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="projeto 1">
+            <div class="overlay"><div>
+              <h3>Projeto 1</h3>
+              <p>Cartão de perfil com hover.</p>
+            </div></div>
+          </article>
+
+          <article class="tile">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="projeto 2">
+            <div class="overlay"><div>
+              <h3>Projeto 2</h3>
+              <p>Galeria responsiva.</p>
+            </div></div>
+          </article>
+
+          <article class="tile">
+            <img src="https://images.unsplash.com/photo-1525182008055-f88b95ff7980?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="projeto 3">
+            <div class="overlay"><div>
+              <h3>Projeto 3</h3>
+              <p>Formulário estilizado.</p>
+            </div></div>
+          </article>
+
+        </div>
+      </section>
+
+      <section class="contact">
+        <h3 style="margin:0">Contato (formulário de treino)</h3>
+        <div class="field">
+          <label>Nome</label>
+          <input type="text" placeholder="Seu nome">
+        </div>
+        <div class="field">
+          <label>Mensagem</label>
+          <textarea rows="4" placeholder="Escreva algo legal..."></textarea>
+        </div>
+        <button class="btn send">Enviar (apenas visual)</button>
+      </section>
+
+      <footer>
+        Projeto de treino • Personalize cores, imagens e tente recriar efeitos diferentes com CSS.
+      </footer>
+    </main>
+  </div>
+
+  <!-- Observação: o CSS aplica as barras de progresso via classes. Para treinar, altere as porcentagens animadas ou adicione animações novas. -->
+</body>
+</html>

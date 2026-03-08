@@ -1,0 +1,18 @@
+@charset 'UTF-8';
+
+body {
+    background: rgb(188, 188, 232);
+}
+
+#titulo-principal {
+    color: red;
+}
+
+.texto {
+    color: blue;
+}
+
+#btn-enviar {
+    background-color: green;
+    color: white;
+}

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt - BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafio02</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+        }
+
+        h1{
+            color: blue;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+        }
+
+        li{
+            font-family: Georgia, 'Times New Roman', Times, serif;
+        }
+
+        
+        .lista li::before {
+            color: rgb(255, 132, 0);
+            content: '>';
+            text-decoration: none;
+            font-weight: normal;
+            font-weight: bold;
+        }
+
+        .lista li::after {
+            color: rgb(255, 132, 0);
+            content: '<';
+            text-decoration: none;
+            font-weight: normal;
+            font-weight: bold;
+        }
+
+        .lista li:hover {
+            color: blue;
+            text-decoration: underline;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Minha Rotina de Estudos</h1>
+    <ul class="lista">
+        <li>
+            Estudar HTML
+        </li>
+        <li>
+            Estudar CSS
+        </li>
+        <li>
+            Estudar JavaScript
+        </li>
+    </ul>
+</body>
+</html>

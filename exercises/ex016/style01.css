@@ -1,0 +1,38 @@
+@charset "UTF-8";
+
+/* Configuração geral */
+* {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-image: linear-gradient(to right, #04BFAD, #04BF9D);
+}
+
+/* Caixa central */
+main {
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 5px 5px 15px rgba(79, 78, 78, 0.734);
+    width: 600px;
+    padding: 10px;
+    margin: 30px auto; /* Agora centraliza */
+}
+
+/* Título principal */
+h1 {
+    color: #172026;
+    text-align: center;
+    text-shadow: 1px 1px 1px #1720269b;
+}
+
+/* Subtítulos */
+h2 {
+    color: #5FCDD9; /* agora com # */
+}
+
+/* Parágrafos */
+p {
+    text-align: justify;
+}
+
